@@ -1,19 +1,84 @@
 # fantasy
 # Pi-hole Allow lists
 # update 2025 03 17
+# update 2026 07 01
+
+# spotify.com
 
 ipluszone.com
+imedia.ipluszone.com
+iserver.ipluszone.com
+
+2c2p.com
+cloudflare.com
 googleapis.com
+headdaddy.com
 linenotify.com
 notify-api.line.me
+proxy.siambit.me
+scdn.co
 ssl.google-analytics.com
 teamos.xyz
-scdn.co
-spotify.com
-2c2p.com
-headdaddy.com
 tuya.com
 tuyaus.com
-proxy.siambit.me
 tracker.cab
-cdn-apple.com
+
+appleid.cdn-apple.com
+cdn-apple.com					# Content delivery network for firmware
+publicassets.cdn-apple.com
+sequoia.cdn-apple.com
+store.storeimages.cdn-apple.com
+store.storevideos.cdn-apple.com
+updates.cdn-apple.com
+
+aaplimg.com					# Hostnames used for datacenter routing
+mzstatic.com					# Content delivery network for Apple Media Services
+
+attester.gateway.icloud.com		# Private Access Tokens
+doh.dns.apple.com
+gateway.icloud.com				# Various iCloud features such as CloudKit
+mask.icloud.com
+mask-h2.icloud.com
+setup.icloud.com
+statici.icloud.com
+
+mail.me.com
+me.com
+
+apple.com					# Apple.com main website
+apple.news				# Apple News short URLs
+apple-cloudkit.com			# CloudKit SDK[1]
+apple-dns.net				# iCloud Private Relay
+apple-livephotoskit.com		# Live Photos Kit SDK[2]
+apple-mapkit.com			# MapKit SDK[3]
+appstore.com				# App Store
+apzones.com				# iCloud in China mainland[4]
+foundationdb.org			# FoundationDB
+icloud.com					# iCloud
+icloud.com.cn				# iCloud in China mainland[4]
+itunes.com					# iTunes Store
+iwork.com					# iWork
+mac.com					# Email service for former .Mac users
+me.com					# Email service for former MobileMe users
+pkl-lang.org				# Pkl "configuration-as-code" language
+posplano.com				# Apple Store planograms
+researchandcare.org			# ResearchKit and HealthKit
+shazam.com				# Shazam
+swift.org					# Swift open source project
+webkit.org					# WebKit open source project
+
+appleschoolcontent.com		# User-generated Apple School Manager content
+axm-usercontent-apple.com	# Apple Business Essentials/School Manager
+icloud-content.com			# User-generated iCloud content
+
+acwellness.com				# AC Wellness Network LLC	Wellness centers in Cupertino and Sunnyvale, CA
+apple-wellnesscenter.com		# AC Wellness Network LLC	Portal to other wellness centers
+beatsbydre.com				# Beats Electronics, LLC		Beats by Dre
+beddit.com				# Beddit Oy				Beddit
+claris.com					# Claris International Inc.		Claris website
+filemaker.com				# Claris International Inc.		FileMaker
+filemaker-cloud.com			# Claris International Inc.		FileMaker Cloud
+ifmcloud.com				# Claris International Inc.		FileMaker Cloud
+pixelmator.com				# Pixelmator Team			Pixelmator
+platoon.ai	Platoon Ltd		# Platoon
+
