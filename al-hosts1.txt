@@ -24,6 +24,7 @@ tuyaus.com
 tracker.cab
 
 appleid.cdn-apple.com
+c.apple.com
 cdn-apple.com					# Content delivery network for firmware
 publicassets.cdn-apple.com
 sequoia.cdn-apple.com
