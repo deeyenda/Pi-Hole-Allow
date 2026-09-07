@@ -83,3 +83,8 @@ ifmcloud.com				# Claris International Inc.		FileMaker Cloud
 pixelmator.com				# Pixelmator Team			Pixelmator
 platoon.ai	Platoon Ltd		# Platoon
 
+#Apple Maps
+gspe19-ssl.ls.apple.com
+gspe72-ssl.ls.apple.com
+gspe11-ssl.ls.apple.com
+gspe35-ssl.ls.apple.com
