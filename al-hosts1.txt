@@ -31,6 +31,7 @@ sequoia.cdn-apple.com
 store.storeimages.cdn-apple.com
 store.storevideos.cdn-apple.com
 updates.cdn-apple.com
+support.apple.com
 
 aaplimg.com					# Hostnames used for datacenter routing
 mzstatic.com					# Content delivery network for Apple Media Services
