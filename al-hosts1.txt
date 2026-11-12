@@ -23,6 +23,9 @@ tuya.com
 tuyaus.com
 tracker.cab
 
+keychron.com
+launcher.keychron.com
+
 appleid.cdn-apple.com
 c.apple.com
 cdn-apple.com					# Content delivery network for firmware
