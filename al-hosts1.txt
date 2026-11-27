@@ -23,6 +23,16 @@ tuya.com
 tuyaus.com
 tracker.cab
 
+# Plex
+plex.tv
+plexapp.com
+plex.direct
+tmdb.org
+themoviedb.org
+thetvdb.com
+fanart.tv
+gracenote.com
+
 keychron.com
 launcher.keychron.com
 
